@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>뇌와 척수의 구조</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+        #brain-image {
+            position: relative;
+            display: inline-block;
+        }
+        .hotspot {
+            position: absolute;
+            cursor: pointer;
+            border-radius: 50%;
+            background-color: rgba(0,0,0,0);
+        }
+        #info-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            background: #fff;
+            display: none;
+            width: 50%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>뇌와 척수의 구조</h1>
+    <div id="brain-image">
+        <img src="brain_spinal.png" alt="뇌와 척수 구조" width="400">
+        
+        <!-- 대뇌 -->
+        <div class="hotspot" style="top: 30px; left: 100px; width: 40px; height: 40px;" 
+             onclick="showInfo('대뇌', '대뇌는 고등 정신 기능(사고, 학습, 기억 등)을 담당합니다.')"></div>
+        
+        <!-- 소뇌 -->
+        <div class="hotspot" style="top: 150px; left: 270px; width: 40px; height: 40px;" 
+             onclick="showInfo('소뇌', '소뇌는 균형과 운동 조절을 담당합니다.')"></div>
+        
+        <!-- 중간뇌 -->
+        <div class="hotspot" style="top: 100px; left: 150px; width: 30px; height: 30px;" 
+             onclick="showInfo('중간뇌', '중간뇌는 감각 및 운동 신호를 중계하는 역할을 합니다.')"></div>
+        
+        <!-- 연수 -->
+        <div class="hotspot" style="top: 200px; left: 180px; width: 30px; height: 30px;" 
+             onclick="showInfo('연수', '연수는 호흡, 심장박동 등 생명 유지 기능을 조절합니다.')"></div>
+        
+        <!-- 척수 -->
+        <div class="hotspot" style="top: 260px; left: 200px; width: 40px; height: 40px;" 
+             onclick="showInfo('척수', '척수는 뇌와 말초신경을 연결하며 신호를 전달합니다.')"></div>
+    </div>
+    
+    <div id="info-box"></div>
+    
+    <script>
+        function showInfo(title, description) {
+            const infoBox = document.getElementById("info-box");
+            infoBox.innerHTML = "<h2>" + title + "</h2><p>" + description + "</p>";
+            infoBox.style.display = "block";
+        }
+    </script>
+</body>
+</html>
